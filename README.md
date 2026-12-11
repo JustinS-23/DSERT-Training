@@ -1,5 +1,5 @@
 # VideoMamba Autoencoder for Automotive Perception
-Recommended to run this via an IDE like VSC.
+It is recommended to run this via an IDE like VSC. Be sure to run all commands via a terminal.
 
 
 ## Files
@@ -22,7 +22,7 @@ It will download the data in your active folder directory under "DSERT-RoLL". It
 
 Make sure to clone the VideoMamba architecture from its Github page ([link](https://github.com/OpenGVLab/VideoMamba)). When running any `dsert_test.py` command, if there is a 'could not import [file]' error, check if the specified folder or file is named differently.
 
-Also be sure that all required files (mamba, data, .py, etc) are in the same directory.
+Also be certain that all required files (mamba, data, .py, etc) are in the same directory.
 
 From dsert_test.py, install all required packages using the command below:
 ```bash
@@ -64,7 +64,7 @@ Slower runs for weaker hardware.
 ```bash
 python dsert_videomamba.py --root /path/to/DSERT-RoLL --vm-path ~/VideoMamba --max-train 2000
 ```
-Requires a Nvidia GPU to run. You can determine if there is an available GPU with the following command:
+The above script requires a Nvidia GPU to run. You can determine if there is an available GPU with the following command:
 ```bash
 python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 ```
